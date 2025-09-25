@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aiman Ikhwan | UI/UX Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F3F4F6;
+        }
+        .portfolio-container {
+            display: flex;
+            min-height: 100vh;
+        }
+        .sidebar {
+            width: 20%;
+            background-color: #0E7490; /* Dark Teal */
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+            color: white;
+            text-align: center;
+            box-shadow: 4px 0 10px rgba(0,0,0,0.1);
+        }
+        .sidebar h1 {
+            font-weight: 700;
+            font-size: 2.5rem;
+            line-height: 1;
+        }
+        .main-content {
+            width: 80%;
+            padding: 4rem 6rem;
+            overflow-y: auto;
+        }
+        .section-header {
+            color: #2DD4BF; /* Light Teal */
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 4px solid #2DD4BF;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        .card {
+            background-color: white;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            padding: 2rem;
+        }
+        .case-study-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 4rem;
+        }
+        .case-study-item img {
+            width: 100%;
+            border-radius: 0.75rem;
+            border: 1px solid #E5E7EB;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease-in-out;
+        }
+        .case-study-item img:hover {
+            transform: scale(1.02);
+        }
+        .caption-heading {
+            color: #2DD4BF; /* Light Teal */
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+        .blurred-image-container {
+            position: relative;
+        }
+        .blurred-image-container img {
+            filter: blur(4px);
+            border-radius: 0.75rem 0.75rem 0 0;
+        }
+        .blurred-image-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(255,255,255,0) 0%, rgba(255,255,255,0.7) 30%, rgba(255,255,255,0.9) 60%, rgba(255,255,255,1) 85%);
+            border-radius: 0.75rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="portfolio-container">
+        <!-- Sidebar with name and bold vertical bar -->
+        <div class="sidebar">
+            <div class="text-center">
+                <h1 class="text-white font-extrabold tracking-wide">AIMAN <br>IKHWAN</h1>
+                <p class="text-sm mt-2 opacity-80">UI/UX DESIGNER</p>
+            </div>
+        </div>
+
+        <!-- Main Content Area -->
+        <div class="main-content relative">
+            
+            <!-- About Me Section -->
+            <div id="about-me" class="mb-24">
+                <div class="section-header">About Me</div>
+                <div class="card p-8">
+                    <p class="text-lg leading-relaxed">
+                        I am a passionate and dedicated UI/UX Designer with a strong focus on creating intuitive, user-friendly experiences for both web and mobile applications. With a background in graphic arts and a proven ability to conduct user research, I specialize in transforming complex user needs into clear, elegant, and aesthetically pleasing interfaces. I thrive on collaboration and are committed to ensuring that design goals are fully aligned with project feasibility and business objectives.
+                    </p>
+                    <div class="mt-6 flex flex-wrap gap-x-12 gap-y-4 text-gray-600 font-medium">
+                        <div class="flex items-center gap-2">
+                            <span class="text-teal-500">📍</span>
+                            <span>Petaling Jaya, MY</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-teal-500">📧</span>
+                            <span>aimanikhwan77@gmail.com</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-teal-500">📞</span>
+                            <span>011 2361 9283</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills & Tools Section -->
+            <div id="skills" class="mb-24">
+                <div class="section-header">Skills & Tools</div>
+                <div class="card p-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-lg font-bold text-gray-700 mb-2">Design Tools</h3>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Figma</li>
+                            <li>Adobe XD</li>
+                            <li>Adobe Illustrator</li>
+                            <li>Adobe Photoshop</li>
+                            <li>Miro</li>
+                            <li>Canva</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-gray-700 mb-2">Software & Systems</h3>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Microsoft Office Suites</li>
+                            <li>Google Workspace</li>
+                            <li>Symphony</li>
+                            <li>Iris</li>
+                            <li>Worksy</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-gray-700 mb-2">Languages</h3>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Bahasa Malaysia</li>
+                            <li>English (Fluent)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Case Study Section -->
+            <div id="case-study" class="mb-24 relative">
+                <div class="section-header">Case Study: Guest Booking - Battery</div>
+                <div class="text-gray-600 text-lg mb-8">
+                    <p class="mb-4">
+                        A redesign project for a mobile application aimed at simplifying the user flow for guest bookings. The goal was to enhance clarity, improve navigation, and create a more visually engaging experience for users looking to book automotive services.
+                    </p>
+                </div>
+                
+                <!-- Case Study Screens -->
+                <div class="case-study-grid mb-16">
+                    <div class="case-study-item">
+                        <img src="https://i.imgur.com/WXeGQ2G.png" alt="Home Screen">
+                        <div class="p-4 rounded-b-xl">
+                            <h4 class="caption-heading">Home Screen Redesign</h4>
+                            <p class="text-sm text-gray-700 mt-1">Enhancing the home screen for intuitive navigation and quick access to essential services and promotions, ensuring key information is always within reach.</p>
+                        </div>
+                    </div>
+                    <div class="case-study-item">
+                        <img src="https://i.imgur.com/VncejbS.png" alt="Product Discovery">
+                        <div class="p-4 rounded-b-xl">
+                            <h4 class="caption-heading">Product Discovery</h4>
+                            <p class="text-sm text-gray-700 mt-1">Streamlining the product listing page to showcase popular items with clear pricing and visuals, simplifying the user's selection process.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-study-grid mb-16">
+                    <div class="case-study-item">
+                        <img src="https://i.imgur.com/byBMgeD.png" alt="Product Details and Call-to-Action">
+                        <div class="p-4 rounded-b-xl">
+                            <h4 class="caption-heading">Product Details and Call-to-Action</h4>
+                            <p class="text-sm text-gray-700 mt-1">Designing a concise product detail view that highlights key features and includes a prominent, action-oriented button for a seamless booking experience.</p>
+                        </div>
+                    </div>
+                    <div class="case-study-item">
+                        <img src="https://i.imgur.com/EYBiS1A.png" alt="Service Page">
+                        <div class="p-4 rounded-b-xl">
+                            <h4 class="caption-heading">Service Selection</h4>
+                            <p class="text-sm text-gray-700 mt-1">Simplifying the service selection flow with clear icons and labels, ensuring users can quickly choose the right service for their needs.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-study-grid mb-16">
+                    <div class="case-study-item">
+                        <img src="https://i.imgur.com/WEjwz8L.png" alt="Order Progress">
+                        <div class="p-4 rounded-b-xl">
+                            <h4 class="caption-heading">Live Order Status</h4>
+                            <p class="text-sm text-gray-700 mt-1">An intuitive progress tracker that keeps users informed about their order status in real time, from processing to completion.</p>
+                        </div>
+                    </div>
+                    <div class="case-study-item">
+                        <img src="https://i.imgur.com/08qA0I3.png" alt="Profile Screen">
+                        <div class="p-4 rounded-b-xl">
+                            <h4 class="caption-heading">Profile and Account Management</h4>
+                            <p class="text-sm text-gray-700 mt-1">A clean and organized profile page that allows users to easily manage their account information, past orders, and settings.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Experience Section -->
+            <div id="experience" class="mb-24">
+                <div class="section-header">Experience</div>
+                <div class="card p-8 space-y-8">
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-700">UI/UX Designer | Bateriku (M) Sdn Bhd</h3>
+                        <p class="text-sm text-gray-500 mb-2">Dec 2023 - Sep 2024</p>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Designed user interfaces for web and mobile applications, focusing on usability and aesthetics.</li>
+                            <li>Conducted user research and gathered feedback to inform design decisions.</li>
+                            <li>Created wireframes, prototypes, and mockups to visualize design concepts.</li>
+                            <li>Collaborated with developers, product managers, and stakeholders to ensure design feasibility and alignment with project goals.</li>
+                            <li>Implemented user interface improvements based on usability testing and feedback.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-700">Talent Acquisition | Bateriku (M) Sdn Bhd</h3>
+                        <p class="text-sm text-gray-500 mb-2">May 2023 - Dec 2023</p>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Managed full-cycle recruitment process for various roles, from sourcing to onboarding.</li>
+                            <li>Utilized multiple sourcing techniques, including social media, networking events and external recruiters.</li>
+                            <li>Conducted thorough interviews and assessments to identify top talent.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-700">Property Agent | DF Group Sdn Bhd</h3>
+                        <p class="text-sm text-gray-500 mb-2">Feb 2023 - May 2023</p>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Prospected for buyer leads, managed appointments and closed for agreements.</li>
+                            <li>Assisted and identified clients' needs during the property showing.</li>
+                            <li>Consulted and marketed with the clients on Selangorku prospective property selling by the project.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-700">Review Assistant (Contract) | Ministry of Education Malaysia</h3>
+                        <p class="text-sm text-gray-500 mb-2">2018 - 2019</p>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Checked and delegated SPM papers accordingly by state and district.</li>
+                            <li>Pre-marked the papers for an easier grading process by a particular Reviewer.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-700">Statistics Assistant (Contract) | Department of Statistics Malaysia</h3>
+                        <p class="text-sm text-gray-500 mb-2">2017</p>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Compiled data from the particular respondent according to the order.</li>
+                            <li>Read compiled data and calculate the respondents' average salary.</li>
+                            <li>Monthly presentation of the outcome of collected data.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-700">Head Sales Assistance | EllHijrah Exclusive Muar</h3>
+                        <p class="text-sm text-gray-500 mb-2">2016 - 2017</p>
+                        <ul class="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Implemented ambitious customer satisfaction objectives and enhanced the staff's customer service capacity to achieve the target.</li>
+                            <li>Monitored and published content to share on the brand's social media profiles.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education Section -->
+            <div id="education" class="mb-24">
+                <div class="section-header">Education</div>
+                <div class="card p-8 space-y-6">
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-700">Diploma in Arts and Design (Graphic Arts and Digital Media)</h3>
+                        <p class="text-sm text-gray-500">Universiti Teknologi MARA (UiTM)</p>
+                        <p class="text-sm text-gray-500">2020 - Present</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-700">UI/UX Figma Advanced Certification</h3>
+                        <p class="text-sm text-gray-500">UDEMY</p>
+                        <p class="text-sm text-gray-500">2023</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-700">Certificate of Cabin Crew and Customer Service Course</h3>
+                        <p class="text-sm text-gray-500">MEATECH</p>
+                        <p class="text-sm text-gray-500">2019</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
